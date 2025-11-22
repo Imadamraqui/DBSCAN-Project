@@ -1,0 +1,8 @@
+Main.class
+NGramSimilarity.class
+SimilarityMeasure.class
+DamerauLevenshtein.class
+SpellingCorrector.class
+PlagiarismDetector.class
+StringCluster.class
+DenseNeighborhoodSegmentation.class

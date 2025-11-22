@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Système de Segmentation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <h2>SEG System</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li data-page="correction">
+                        <i class="fas fa-spell-check"></i>
+                        <span>Correction Orthographique</span>
+                    </li>
+                    <li data-page="segmentation">
+                        <i class="fas fa-code-branch"></i>
+                        <span>Segmentation</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Correction Page -->
+            <div class="page active" id="correction-page">
+                <h2>Correction Orthographique</h2>
+                <div class="input-container">
+                    <div id="correction-text" class="editable-text" contenteditable="true" placeholder="Entrez le texte à corriger..."></div>
+                    <div id="suggestions-container" class="suggestions-container"></div>
+                </div>
+                <div class="result-container">
+
+                    <div id="correction-result"></div>
+                </div>
+            </div>
+
+            <!-- Segmentation Page -->
+            <div class="page" id="segmentation-page">
+                <h2>Segmentation de Texte</h2>
+                <div class="input-container">
+                    <textarea id="segmentation-text" placeholder="Entrez les textes à segmenter (un par ligne)..."></textarea>
+                    <button onclick="segmentText()">Segmenter</button>
+                </div>
+                <div class="result-container">
+                    <h3>Segments trouvés</h3>
+                    <div id="segmentation-result"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
